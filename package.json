@@ -1,0 +1,37 @@
+{
+  "name": "voicedraft",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:migrate": "node scripts/migrate.js",
+    "db:seed": "node scripts/seed.js",
+    "test:hygiene": "node scripts/test-hygiene.js",
+    "test:live": "TEST_MODE=true node scripts/test-live.js",
+    "dry-run": "DRY_RUN=true npm run dev"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "next": "^14.2.1",
+    "next-auth": "^4.24.11",
+    "typescript": "^5.4.2",
+    "tailwindcss": "^3.4.1",
+    "autoprefixer": "^10.4.18",
+    "postcss": "^8.4.35",
+    "react-hot-toast": "^2.4.1",
+    "@google/generative-ai": "^0.7.0",
+    "googleapis": "^129.0.0",
+    "@types/node": "^20.11.15",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.2.1"
+  }
+}
